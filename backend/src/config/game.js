@@ -1,0 +1,4 @@
+const BET_AMOUNT = 10;
+const STARTING_BALANCE = 100;
+
+module.exports = { BET_AMOUNT, STARTING_BALANCE };
