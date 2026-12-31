@@ -1,4 +1,4 @@
-# coinflig
+# coinflip
 
 A React and Express coin-flip game. The five seeded players play against a server-generated system flip using a fixed 10-point bet.
 
